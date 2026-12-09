@@ -1,3 +1,5 @@
+* upstream: https://github.com/zzsting88/relayAPI
+
 # AI API中转站推荐与评测
 
 ## 写在前面的话
